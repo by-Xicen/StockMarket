@@ -1,0 +1,33 @@
+# Qt 生成的临时文件
+*.pro.user
+*.user
+*.creator*
+*.files
+*.includes
+*.config
+Makefile*
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# 构建目录
+build-*/
+cmake-build-*/
+Debug/
+Release/
+*/Debug/
+*/Release/
+
+# IDE 配置
+.idea/
+.vscode/
+.vs/
+
+# Qt Creator 本地配置
+*.config
+*.creator.user*
